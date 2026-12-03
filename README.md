@@ -5,7 +5,7 @@ A peer-to-peer campus marketplace for students and faculty of Noakhali Science a
 Group project developed at the Institute of Information Technology (IIT), NSTU.
 
 - **Repository:** https://github.com/shorna66/UniMarket
-- **Original Team Repository:** https://github.com/AyorafHossain/UniMarket_SPL2_Project
+
 
 ## Overview
 
