@@ -575,7 +575,6 @@ Before releasing a new version of UniMarket to students:
 
 ## 18. Maintainer Notes
 
-- **Primary Repository**: [UniMarket_SPL2_Project](https://github.com/AyorafHossain/UniMarket_SPL2_Project)
 - **Target Organization**: Noakhali Science and Technology University (NSTU)
 - **Architecture Type**: Dual Flutter Client/Admin with Firebase Serverless BaaS
 - **Admin Setup**: First-time administrators must have their Firestore `users/{uid}` document updated manually with `role: "admin"` via the Firebase Web Console.
